@@ -1,0 +1,744 @@
+```{r}
+name <- "Aude"
+print(name)
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+```{r}
+
+```
+
+
+
+```{r}
+favorite <- readline(prompt='Enter your favorite number:')
+print(favorite)
+```
+
+```{r}
+num <- as.integer("100")
+print(num)
+print(class(num))
+
+```
+
+
+```{r}
+price <- 9.99 
+print(as.integer(price))
+
+```
+
+
+```{r}
+text <- "This is the first line
+This is the second line"
+cat(text)
+
+```
+
+
+```{r}
+print(paste(rep("Hello", 5), collapse = " "))
+```
+
+
+
+```{r}
+message <- paste("My score is", 95)
+print(message)
+
+```
+
+
+```{r}
+print(grepl("apple", "I have an apple and a banana"))
+
+```
+
+
+```{r}
+r <- 5
+area <- 3.14 * (r**2)
+print(area)
+
+```
+
+
+```{r}
+if (17 %% 2 == 0){
+  print(paste('17 is Even'))
+}
+
+
+```
+
+
+```{r}
+x <- 5
+x <- x + 10
+print(x)
+
+```
+
+
+```{r}
+a <- 10
+b <- 20
+print(a > b)
+print(a <= b)
+
+```
+
+
+```{r}
+age <- readline('Enter your age:')
+if(age >= 13 & age <= 19){
+print('You are a teenager')
+}else{
+print('You are not a teenager')
+}
+
+```
+
+
+```{r}
+char <- readline('Enter a character:')
+if(char == "y" | char == "n"){
+print('Valid input')
+}else{
+print('Invalid input')
+}
+
+```
+
+
+```{r}
+is_logged_in <- TRUE
+print(!is_logged_in)
+
+```
+
+
+```{r}
+list_a <- list(1, 2, 3)
+list_b <- list(1, 2, 3)
+print(identical(list_a, list_b))
+
+```
+
+
+```{r}
+print(5 %in% c(1, 2, 3, 4, 5))
+
+```
+
+
+```{r}
+value <- NULL
+print(is.null(value))
+
+```
+
+
+```{r}
+num <- readline('Enter a number:')
+if (num > 0) {
+print("Positive")
+}
+
+```
+
+
+```{r}
+num <- readline('Enter a number:')
+num <- as.numeric(num)
+if (num %% 2 == 0) {
+print("Even")
+} else {
+print("Odd")
+}
+
+```
+
+
+```{r}
+grade <- readline('Enter a grade:')
+if (grade < 50) {
+print("F")
+} else if (grade < 70) {
+print("C")
+} else if (grade < 90) {
+print("B")
+} else {
+print("A")
+}
+
+```
+
+
+```{r}
+fruits <- c("apple", "banana", "cherry")
+for (fruit in fruits) {
+print(fruit)
+}
+
+```
+
+
+```{r}
+total <- 0
+for (i in 1:10) {
+total <- total + i
+}
+print(total)
+
+```
+
+
+```{r}
+i <- 5
+while (i >= 1) {
+print(i)
+i <- i - 1
+}
+
+```
+
+
+```{r}
+repeat {
+user <- readline("Type 'stop': ")
+if (user == "stop") break
+}
+
+```
+
+
+```{r}
+for (i in 1:4) {
+for (j in 1:4) {
+cat("#")
+}
+cat("\n")
+}
+
+```
+
+
+```{r}
+for (i in 1:10) {
+if (i == 5) break
+print(i)
+}
+
+```
+
+
+```{r}
+for (i in 1:10) {
+if (i == 5) next
+print(i)
+}
+
+```
+
+
+```{r}
+greet <- function() {
+print("Hello, there!")
+}
+
+```
+
+
+```{r}
+greet()
+
+```
+
+```{r}
+multiply <- function(a, b) {
+return(a * b)
+}
+
+```
+
+
+
+```{r}
+multiply(2,7)
+
+```
+
+
+```{r}
+describe_pet <- function(pet_name, animal_type = "dog") {
+print(paste("I have a", animal_type, "named", pet_name))
+}
+
+```
+
+
+```{r}
+describe_pet('Precious','dog' )
+
+```
+
+
+```{r}
+get_max <- function(numbers) {
+return(max(numbers))
+}
+
+```
+
+
+```{r}
+numbers <- c(2,6,9,16,93)
+get_max(numbers)
+
+```
+
+
+```{r}
+test <- function() {
+x1 <- 10
+print(x1)
+}
+
+```
+
+
+```{r}
+test()
+print(x1)
+
+```
+
+
+```{r}
+global_var <- "Hello"
+show_var <- function() {
+print(global_var)
+}
+
+```
+
+
+```{r}
+show_var()
+
+```
+
+
+```{r}
+nums <- c(1, 2, 3, 4, 5, 6)
+even <- nums[nums %% 2 == 0]
+print(even)
+
+```
+
+
+```{r}
+temps <- c(0, 10, 20)
+fahrenheit <- temps * 9/5 + 32
+print(fahrenheit)
+
+```
+
+
+```{r}
+countdown <- function(n) {
+if (n == 0) return()
+print(n)
+countdown(n - 1)
+}
+
+```
+
+
+```{r}
+countdown(10)
+
+```
+
+
+```{r}
+square <- function(x){
+result <- x**2
+print(result)
+}
+
+```
+
+
+```{r}
+square(2)
+
+```
+
+
+```{r}
+colors <- c("red", "blue", "green")
+print(colors[2])
+
+```
+
+
+```{r}
+colors <- append(colors, "yellow")
+print(colors)
+
+```
+
+
+```{r}
+months <- c("Januuary", "February", "March", "April","June","July", "August", "September", "October", "November", "December")
+print(months)
+
+```
+
+
+```{r}
+student <- list(
+name = "Alice",
+age = 20,
+courses = c("Math", "CS")
+)
+print(student)
+
+```
+
+
+```{r}
+print(student$age)
+
+```
+
+
+```{r}
+student$year <- 2
+print(student)
+
+```
+
+
+```{r}
+s <- unique(c(1, 2, 2, 3, 4, 4, 5))
+print(s)
+
+```
+
+
+```{r}
+colors <- colors[colors != "blue"]
+print(colors)
+
+```
+
+
+```{r}
+print(names(student))
+
+```
+
+
+```{r}
+intersect(c(1, 2, 3), c(2, 3, 4))
+
+```
+
+
+```{r}
+library(dplyr)
+library(ggplot2)
+
+```
+
+
+```{r}
+arr <- c(1, 2, 3, 4, 5)
+print(arr)
+
+```
+
+
+```{r}
+zeros <- matrix(0, nrow = 3, ncol = 3)
+print(zeros)
+
+```
+
+
+```{r}
+df <- data.frame(
+Name = c("Alice", "Bob"),
+Age = c(24, 35)
+)
+print(df)
+
+```
+
+
+```{r}
+iris_data <- iris
+
+```
+
+```{r}
+head(iris_data, 5)
+
+```
+
+
+```{r}
+str(iris_data)
+
+```
+
+
+```{r}
+plot(c(1, 4, 2, 5), type = "l")
+
+```
+
+
+```{r}
+plot(iris_data$Sepal.Length, iris_data$Sepal.Width)
+
+```
+
+
+```{r}
+X <- iris_data[, 1:4]
+y <- iris_data$Species
+
+```
+
+
+```{r}
+set.seed(123)
+sample_size <- floor(0.8 * nrow(iris_data))
+train_index <- sample(seq_len(nrow(iris_data)), size = sample_size)
+X_train <- X[train_index, ]
+X_test <- X[-train_index, ]
+y_train <- y[train_index]
+y_test <- y[-train_index]
+
+```
+
+
+```{r}
+arr <- c(1, 2, 3, 4, 5)
+arr
+
+```
+
+
+```{r}
+zeros <- matrix(0, nrow = 2, ncol = 3)
+zeros
+
+```
+
+
+```{r}
+ones <- matrix(1, nrow = 4, ncol = 4)
+ones
+
+```
+
+
+```{r}
+seq_arr <- seq(0, 1, length.out = 10)
+print(seq_arr)
+
+```
+
+
+```{r}
+random_matrix <- matrix(rnorm(25, mean = 0, sd = 1), nrow = 5)
+print(random_matrix)
+
+```
+
+
+```{r}
+arr2d <- matrix(1:15, nrow = 3, ncol = 5)
+dim(arr2d)
+length(dim(arr2d))
+
+```
+
+
+```{r}
+arr <- c(10, 28, 30, 40, 50)
+print(arr[1])
+
+```
+
+
+```{r}
+arr <- seq(10, 60, by = 10)
+print(arr[2:4])
+
+```
+
+
+```{r}
+arr <- c(1, 2, 3, 4, 5, 6)
+filtered <- arr[arr > 3]
+print(filtered)
+
+```
+
+
+```{r}
+a <- c(1, 2, 3)
+b <- c(4, 5, 6)
+print(a + b)
+
+```
+
+
+```{r}
+names_vec <- c("Alice", "Bob", "Charlie")
+print(names_vec)
+
+```
+
+```{r}
+df <- data.frame(
+Name = c("Anna", "Bob", "Charlie"),
+Age = c(25, 30, 35)
+)
+print(df)
+
+```
+
+
+```{r}
+head(df, 2)
+
+```
+
+
+```{r}
+print(df$Age)
+
+```
+
+
+```{r}
+str(df)
+
+```
+
+
+```{r}
+df_filtered <- df[df$Age > 25, ]
+print(df_filtered)
+
+```
+
+
+```{r}
+df$City <- c("London", "New York", "Berlin")
+print(df)
+
+```
+
+```{r}
+summary(df$Age)
+
+```
+
+```{r}
+df2 <- data.frame(A = c(1, 2, NA))
+df2$A[is.na(df2$A)] <- 0
+print(df2)
+
+```
+
+
+```{r}
+df_csv <- read.csv("data.csv")
+
+```
+
+
+```{r}
+plot(c(1, 2, 3, 4), type = "l")
+```
+
+```{r}
+plot(c(1, 4, 2, 5), type = "l",
+     main = "My First Plot",
+     xlab = "X",
+     ylab = "Y")
+```
+
+
+```{r}
+x <- c(1, 2, 3, 4, 5)
+y <- c(2, 4, 1, 5, 3)
+plot(x, y)
+```
+
+
+```{r}
+categories <- c("A", "B", "C")
+values <- c(5, 7, 3)
+barplot(values, names.arg = categories)
+```
+
+
+```{r}
+hist(rnorm(1000))
+```
+
+
+```{r}
+par(mfrow = c(1, 2))
+plot(c(1,2,3,4), type="l")
+barplot(c(5,7,3))
+
+```
+
+
+```{r}
+plot(c(1,2,3,4), type="l", lty=2)
+
+```
+
+```{r}
+plot(c(1,2,3), type="l")
+lines(c(3,2,1), lty=2)
+legend("topright", legend=c("y1", "y2"), lty=c(1,2))
+```
+
+
+```{r}
+plot(c(0, 5, 10, 0, -3, 4),byrow=T,nrow=2,ncol =3, ylim=c(-5,5), xlim=c(0,10))
+```
+
+
+```{r}
+png("my_plot.png")
+plot(c(1,2,3,4))
+dev.off()
+```
+
+
